@@ -1,0 +1,6 @@
+# Actors Grade Example
+B001, James, Bond, 45, 2025
+B002, Daniel, Craig, 30, 2025
+B007, Dr, Who, 70.9, 2025
+B008, Jonny, English, 60.2, 2025
+B009, Ethan, Hunt, 20, 2025
